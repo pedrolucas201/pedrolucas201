@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/header-v2.svg" width="100%" alt="Pedro Gomes · Full Stack & Mobile" />
+<img src="assets/header-v3.svg" width="100%" alt="Pedro Gomes · Go (Golang) · Back-end · Flutter" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3DDC97&center=true&vCenter=true&width=640&lines=App+Flutter+em+produ%C3%A7%C3%A3o+com+motoristas+em+campo;Backends+em+Go+no+GCP;Pagamentos+Pix+%2B+cart%C3%A3o+com+Laravel;S%C3%B3+subo+o+que+eu+sei+explicar;Aberto+a+vagas+remotas" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3DDC97&center=true&vCenter=true&width=640&lines=Backends+em+Go+em+produ%C3%A7%C3%A3o;APIs+REST+no+GCP;Apps+Flutter+do+requisito+ao+suporte;S%C3%B3+subo+o+que+eu+sei+explicar;Aberto+a+vagas+remotas" alt="Typing SVG" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gomesdev1)
 [![Énóis](https://img.shields.io/badge/-Énóis-7c3aed?style=for-the-badge)](https://enois.ia.br/profissional/pedrogomes.dev)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-0e1418?style=for-the-badge&logo=githubpages&logoColor=3ddc97)](https://pedrolucas201.github.io)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-0e1418?style=for-the-badge&logo=vercel&logoColor=60a5fa)](https://pedrolucasgomes.vercel.app)
 [![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devgomesss@gmail.com)
 
 </div>
@@ -15,12 +15,12 @@
 
 ## Sobre mim
 
-Sou **Pedro Lucas Gomes**, dev full stack e mobile em **Pernambuco**, trabalhando 100% remoto.
+Sou **Pedro Lucas Gomes**, desenvolvedor **Go (Golang)**, back-end e Flutter, em **Pernambuco**, trabalhando 100% remoto.
 
-- 📱 **Mobile:** app Flutter de navegação pra transporte de carga, em produção com motoristas em campo (rota que respeita altura e peso do caminhão).
-- ⚙️ **Backend:** Go serverless no GCP com cache, limite de uso por usuário, regras novas em "modo sombra" e webhooks idempotentes.
-- 💳 **Pagamentos:** plataforma de assinaturas em Laravel com Pix e cartão, conciliação contra o extrato do gateway e verificação de identidade.
-- 🧪 **Qualidade:** acumulei o papel de QA num SaaS multi-tenant pra prefeituras (Java). Hoje: 600+ testes no app Flutter, CI e beta em aparelho real antes de cada release.
+- ⚙️ **Backend:** APIs REST em Go no GCP, em produção desde fev/2026, em projetos de clientes e em produto próprio.
+- 📱 **Mobile:** apps Flutter em produção, do levantamento de requisitos ao suporte depois do lançamento.
+- 🐘 **PHP:** já mantive plataforma Laravel em produção.
+- 🧪 **Qualidade:** acumulei o papel de QA num SaaS multi-tenant pra prefeituras (Java). Hoje: teste, CI e beta em aparelho real antes de cada release.
 - 🤖 **IA como apoio:** Claude Code com skills e MCP que eu mesmo montei, mas só subo o que eu sei explicar: leio o diff, escrevo teste e testo.
 
 > 🎓 Cursando Análise e Desenvolvimento de Sistemas na UNINASSAU · 🚀 aberto a vagas remotas, júnior ou pleno, no Brasil ou fora.
@@ -37,7 +37,7 @@ type Dev struct {
 var pedro = Dev{
 	Nome:     "Pedro Lucas Gomes",
 	Local:    "Pernambuco, BR (remoto)",
-	Stack:    []string{"Flutter", "Go", "Laravel", "React/TS", "PostgreSQL", "GCP"},
+	Stack:    []string{"Go", "Flutter", "Laravel", "React/TS", "PostgreSQL", "GCP"},
 	Foco:     "coisa que roda em produção",
 	Workflow: []string{"build", "test", "ship"},
 }
@@ -87,7 +87,6 @@ var pedro = Dev{
 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Cloud Build](https://img.shields.io/badge/Cloud_Build-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Testes](https://img.shields.io/badge/600%2B_testes-3ddc97?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
